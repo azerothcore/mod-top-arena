@@ -1,6 +1,7 @@
 #include "ArenaTeam.h"
 #include "ArenaTeamMgr.h"
 #include "Chat.h"
+#include "DatabaseEnv.h"
 #include "ObjectMgr.h"
 #include "Player.h"
 #include "ScriptedGossip.h"
